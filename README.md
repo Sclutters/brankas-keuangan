@@ -103,6 +103,6 @@ Untuk keperluan akademik - UAS Praktikum Pemrograman Web. © 2026
 
 ---
 
-**Kelompok 4**
-- Fadhal Hidayat
+**Pembuat**
 - Hidayat Setya Indrayana
+- Fadhal Hidayat

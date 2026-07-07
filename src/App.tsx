@@ -97,7 +97,7 @@ export default function App() {
       )}
 
       <footer className="pb-10 pt-4 text-center text-xs" style={{ color: '#9ca3af' }}>
-        © 2026 Brankas · Kelompok 4 - Fadhal Hidayat & Hidayat Setya Indrayana
+        © 2026 Brankas
       </footer>
     </div>
   );
